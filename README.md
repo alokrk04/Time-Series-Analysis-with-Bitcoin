@@ -60,3 +60,19 @@ The project implements and compares three distinct forecasting approaches to pre
 
 ### Conclusion
 This project demonstrates a full-stack data science workflow, moving from raw API data ingestion to advanced multi-model forecasting and NLP-based sentiment analysis, finally delivering actionable insights via a deployed web interface.
+
+
+---
+
+## Validation and engineering roadmap
+
+Use chronological splits and compare forecasting models with a naive baseline. Report MAE/RMSE, forecast horizon, and avoid look-ahead leakage.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
